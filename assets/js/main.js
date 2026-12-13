@@ -283,6 +283,16 @@
 
     faqSearch.addEventListener("input", applyFaqFilter);
 
+    document.querySelectorAll('.faq-tools nav a[href^="#faq-"]').forEach((link) => {
+      link.addEventListener("click", (event) => {
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        const group = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+        if (!group?.hidden) return;
+        faqSearch.value = "";
+        applyFaqFilter();
+      });
+    });
+
     items.forEach((item) => {
       item.addEventListener("toggle", () => {
         if (!item.open) return;
