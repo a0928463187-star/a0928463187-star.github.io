@@ -291,3 +291,24 @@ main p { line-height:1.85; }
 /* Match the light page palette so all error-page copy stays legible. */
 .page-404 .not-found-panel { background:var(--ivory); color:var(--ink); }
 .page-about .education-note .eyebrow { color:var(--gold-light); }
+
+/* Unified reading scale across the existing page layouts. */
+:root { --sans: "Microsoft JhengHei", "Noto Sans TC", "PingFang TC", sans-serif; }
+main h1 { font-size: 2.25rem !important; line-height: 1.4; }
+main h2 { font-size: 1.5rem !important; line-height: 1.5; }
+main h3 { font-size: 1.25rem !important; line-height: 1.55; }
+.work-section, .page-career .section-pad { padding-block: 44px; }
+.work-hero { padding-block: 36px 44px; }
+.work-heading { margin-bottom: 24px; }
+.work-heading p, .problem-card p, .credential-evidence p, .credential-info .proof-context, .featured-credential .proof-purpose { font-size: 1rem; }
+.work-positioning { font-size: 1.5rem; }
+.page-jumps { display: flex; flex-wrap: wrap; gap: 8px 12px; margin: 0 auto 24px; padding-block: 12px; border-bottom: 1px solid var(--line); }
+.page-jumps a { font-size: 1rem; }
+@media (max-width: 780px) {
+  main h1 { font-size: 1.875rem !important; }
+  main h2 { font-size: 1.375rem !important; }
+  .work-positioning { font-size: 1.25rem; }
+  .work-section, .page-career .section-pad { padding-block: 32px; }
+  .work-hero { padding-block: 24px 32px; }
+  .page-jumps { margin-bottom: 16px; }
+}
